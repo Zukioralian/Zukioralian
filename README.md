@@ -1,0 +1,17 @@
+<div align="center">
+
+<img src="profile-banner.svg" alt="Zukioralian - профиль GitHub" width="100%" />
+
+<img src="profile-orbit.svg" alt="Декоративная анимация орбит" width="100%" />
+
+</div>
+
+<img src="profile-about.svg" alt="Обо мне" width="100%" />
+
+## Проекты
+
+<a href="https://github.com/Zukioralian/awesome-telegram-clients"><img src="project-telegram.svg" alt="awesome-telegram-clients: каталог альтернативных клиентов телеграма с платформами, лицензиями и ссылками" width="100%" /></a>
+
+<a href="https://github.com/Zukioralian/de-robotize-ru"><img src="project-de-robotize.svg" alt="de-robotize-ru: скилл для редактуры русских текстов и линтер mtlint на Go" width="100%" /></a>
+
+<img src="profile-disclaimer.svg" alt="Дисклеймер: я не программист и сам код не пишу. Проекты собираю с помощью ИИ." width="100%" />

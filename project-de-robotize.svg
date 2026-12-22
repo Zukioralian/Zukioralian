@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">de-robotize-ru</title>
+  <desc id="desc">Скилл для написания и редактуры русских текстов. Правила против штампов и канцелярита, примеры и линтер mtlint на Go.</desc>
+  <rect width="1200" height="250" rx="30" fill="#30263d"/>
+  <g transform="translate(68 70)">
+    <rect width="96" height="96" rx="30" fill="#d0bcff"/>
+    <path d="M29 25h38v46H29ZM37 37h22M37 47h22M37 57h13" fill="none" stroke="#381e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="198" y="80" font-size="35" font-weight="700" fill="#eaddff">de-robotize-ru</text>
+    <text x="198" y="121" font-size="23" fill="#d0bcff">Скилл для написания и редактуры русских текстов</text>
+    <text x="198" y="158" font-size="20" fill="#cac4d0">Правила против штампов и канцелярита, примеры и линтер mtlint на Go.</text>
+    <rect x="198" y="185" width="228" height="39" rx="19.5" fill="#4f378b"/>
+    <text x="221" y="211" font-size="18" fill="#eaddff">Открыть репозиторий</text>
+  </g>
+  <g transform="translate(1090 67)" fill="none" stroke="#6750a4" stroke-width="3">
+    <path d="M-32 0H32M0-32V32"/><circle r="27" stroke="#d0bcff" stroke-dasharray="20 150"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

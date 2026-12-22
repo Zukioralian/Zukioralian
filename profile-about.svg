@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title description">
+  <title id="title">Обо мне</title>
+  <desc id="description">Мои эксперименты и проекты, собранные в процессе изучения новых идей.</desc>
+  <rect width="1200" height="270" rx="30" fill="#211b2b"/>
+  <circle cx="77" cy="75" r="24" fill="#51416f"/>
+  <path d="M66 75l8 8 15-17" fill="none" stroke="#d0bcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="84" fill="#f2eaff" font-family="system-ui, sans-serif" font-size="32" font-weight="700">Обо мне</text>
+  <g font-family="system-ui, sans-serif" font-size="21" fill="#eaddff">
+    <rect x="52" y="120" width="1096" height="54" rx="18" fill="#30263d"/>
+    <circle cx="83" cy="147" r="12" fill="#6750a4"/><text x="111" y="155">Здесь собраны мои эксперименты и проекты</text>
+    <rect x="52" y="188" width="1096" height="54" rx="18" fill="#30263d"/>
+    <circle cx="83" cy="215" r="12" fill="#6750a4"><animate attributeName="fill" values="#6750a4;#d0bcff;#6750a4" dur="3s" repeatCount="indefinite"/></circle>
+    <text x="111" y="223">Каталог клиентов телеграма и инструменты для работы с текстом</text>
+  </g>
+</svg>
