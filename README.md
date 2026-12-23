@@ -14,4 +14,6 @@
 
 <a href="https://github.com/Zukioralian/de-robotize-ru"><img src="project-de-robotize.svg" alt="de-robotize-ru: скилл для редактуры русских текстов и линтер mtlint на Go" width="100%" /></a>
 
+<a href="https://github.com/Zukioralian/omnifetch"><img src="project-omnifetch.svg" alt="omnifetch: системная информация Linux в терминале, 86 модулей, темы и экспорт в JSON, SVG и HTML" width="100%" /></a>
+
 <img src="profile-disclaimer.svg" alt="Дисклеймер: я не программист и сам код не пишу. Проекты собираю с помощью ИИ." width="100%" />

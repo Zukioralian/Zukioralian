@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">omnifetch</title>
+  <desc id="desc">Системная информация Linux в терминале. Утилита на Rust: 86 модулей, темы и экспорт в JSON, SVG и HTML.</desc>
+  <rect width="1200" height="250" rx="30" fill="#211b2b"/>
+  <g transform="translate(68 70)">
+    <rect width="96" height="96" rx="30" fill="#4f378b"/>
+    <g fill="none" stroke="#d0bcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="21" y="26" width="54" height="44" rx="6"/>
+      <path d="m32 39 9 9-9 9M49 57h14"/>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="198" y="80" font-size="35" font-weight="700" fill="#eaddff">omnifetch</text>
+    <text x="198" y="121" font-size="23" fill="#d0bcff">Системная информация Linux в терминале</text>
+    <text x="198" y="158" font-size="20" fill="#cac4d0">Утилита на Rust: 86 модулей, темы и экспорт в JSON, SVG и HTML.</text>
+    <rect x="198" y="185" width="228" height="39" rx="19.5" fill="#4f378b"/>
+    <text x="221" y="211" font-size="18" fill="#eaddff">Открыть репозиторий</text>
+  </g>
+  <g transform="translate(1090 67)" fill="none" stroke="#6750a4" stroke-width="3">
+    <circle r="34"/>
+    <path d="m-15-12 12 12-12 12M6 12h13" stroke="#d0bcff" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
