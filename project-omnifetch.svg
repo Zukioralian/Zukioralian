@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
-  <title id="title">omnifetch</title>
+  <title id="title">omni-fetch</title>
   <desc id="desc">Системная информация Linux в терминале. Утилита на Rust: 86 модулей, темы и экспорт в JSON, SVG и HTML.</desc>
   <rect width="1200" height="250" rx="30" fill="#211b2b"/>
   <g transform="translate(68 70)">
@@ -10,7 +10,7 @@
     </g>
   </g>
   <g font-family="system-ui, sans-serif">
-    <text x="198" y="80" font-size="35" font-weight="700" fill="#eaddff">omnifetch</text>
+    <text x="198" y="80" font-size="35" font-weight="700" fill="#eaddff">omni-fetch</text>
     <text x="198" y="121" font-size="23" fill="#d0bcff">Системная информация Linux в терминале</text>
     <text x="198" y="158" font-size="20" fill="#cac4d0">Утилита на Rust: 86 модулей, темы и экспорт в JSON, SVG и HTML.</text>
     <rect x="198" y="185" width="228" height="39" rx="19.5" fill="#4f378b"/>
