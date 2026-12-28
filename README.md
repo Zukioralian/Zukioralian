@@ -16,4 +16,6 @@
 
 <a href="https://github.com/Zukioralian/omni-fetch"><img src="project-omnifetch.svg" alt="omni-fetch: системная информация Linux в терминале, 86 модулей, темы и экспорт в JSON, SVG и HTML" width="100%" /></a>
 
+<a href="https://github.com/Zukioralian/omni-iuse"><img src="project-omni-iuse.svg" alt="omni-iuse: I USE ARCH BTW в терминале, 432 дистрибутива и 72 DE/WM" width="100%" /></a>
+
 <img src="profile-disclaimer.svg" alt="Дисклеймер: я не программист и сам код не пишу. Проекты собираю с помощью ИИ." width="100%" />
