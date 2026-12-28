@@ -13,7 +13,5 @@
     <rect x="198" y="185" width="228" height="39" rx="19.5" fill="#4f378b"/>
     <text x="221" y="211" font-size="18" fill="#eaddff">Открыть репозиторий</text>
   </g>
-  <g transform="translate(1090 67)" fill="none" stroke="#6750a4" stroke-width="3">
-    <path d="M-32 0H32M0-32V32"/><circle r="27" stroke="#d0bcff" stroke-dasharray="20 150"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/></circle>
-  </g>
+  <g transform="translate(1090 67)"><path d="M0-30 L8-8 L30-8 L12 5 L19 28 L0 14 L-19 28 L-12 5 L-30-8 L-8-8 Z" fill="none" stroke="#d0bcff" stroke-width="3" stroke-linejoin="round"/></g>
 </svg>
