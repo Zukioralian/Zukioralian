@@ -14,7 +14,7 @@
 
 <a href="https://github.com/Zukioralian/de-robotize-ru"><img src="project-de-robotize.svg" alt="de-robotize-ru: скилл для редактуры русских текстов и линтер mtlint на Go" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/omni-fetch"><img src="project-omnifetch.svg" alt="omni-fetch: системная информация Linux в терминале, 86 модулей, темы и экспорт в JSON, SVG и HTML" width="100%" /></a>
+<a href="https://github.com/Zukioralian/omni-fetch"><img src="project-omni-fetch.svg" alt="omni-fetch: системная информация в терминале, 86 модулей, темы и экспорт в JSON, SVG и HTML" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/omni-iuse"><img src="project-omni-iuse.svg" alt="omni-iuse: I USE ARCH BTW в терминале, 432 дистрибутива и 72 DE/WM" width="100%" /></a>
 
