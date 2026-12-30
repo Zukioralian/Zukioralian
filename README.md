@@ -10,7 +10,6 @@
 
 ## Проекты
 
-<a href="https://github.com/Zukioralian/awesome-telegram-clients"><img src="project-telegram.svg" alt="awesome-telegram-clients: каталог альтернативных клиентов телеграма с платформами, лицензиями и ссылками" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/de-robotize-ru"><img src="project-de-robotize.svg" alt="de-robotize-ru: скилл для редактуры русских текстов и линтер mtlint на Go" width="100%" /></a>
 
