@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <defs><linearGradient id="title-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#d4d4d4"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient></defs>
   <title id="title">omni-pipes</title>
-  <desc id="desc">Трубы ползут по терминалу. Рерайт pipes на Rust: один бинарник, Windows-бэкенд.</desc>
-  <rect width="1200" height="250" rx="32" fill="#0b0b0b"/>
-  <g font-family="Noto Sans, sans-serif">
-    <text x="64" y="82" font-size="42" font-weight="800" letter-spacing="-1" fill="#ffffff">omni-pipes</text>
-    <text x="64" y="124" font-size="24" fill="#bdbdbd">Трубы ползут по терминалу</text>
-    <text x="64" y="162" font-size="21" fill="#8a8a8a">Рерайт pipes на Rust: один бинарник, Windows-бэкенд.</text>
-    <rect x="64" y="186" width="244" height="40" rx="20" fill="#141414"/>
-    <text x="186" y="212" text-anchor="middle" font-size="18" fill="#a8a8a8">Открыть репозиторий</text>
-    <rect x="1056" y="48" width="80" height="40" rx="20" fill="#101010"/>
-    <text x="1096" y="74" text-anchor="middle" font-size="18" fill="#8a8a8a">Rust</text>
+  <desc id="desc">Трубы ползут по терминалу. Рерайт pipes.sh на Rust: наборы труб, градиенты, слои, пресеты и Windows. Версия: v0.2.0.</desc>
+  <rect width="1200" height="250" rx="38" fill="#0b0b0b"/>
+  <rect x="28" y="28" width="1144" height="194" rx="32" fill="#101010"/>
+  <g font-family="Noto Sans, system-ui, sans-serif">
+    <text x="72" y="84" font-size="42" font-weight="800" letter-spacing="-1" fill="url(#title-gradient)">omni-pipes</text>
+    <rect x="1036" y="52" width="92" height="38" rx="19" fill="#141414"/>
+    <text x="1082" y="77" font-size="17" font-weight="600" text-anchor="middle" fill="#8a8a8a">v0.2.0</text>
+    <text x="74" y="124" font-size="24" fill="#d4d4d4">Трубы ползут по терминалу</text>
+    <text x="74" y="156" font-size="20" fill="#8a8a8a">Рерайт pipes.sh на Rust: наборы труб, градиенты, слои, пресеты и Windows.</text>
+    <rect x="72" y="174" width="238" height="38" rx="19" fill="#141414"/>
+    <text x="191" y="199" font-size="17" font-weight="600" text-anchor="middle" fill="#d4d4d4">Открыть репозиторий</text>
   </g>
 </svg>

@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="profile-banner.svg" alt="Zukioralian - профиль GitHub" width="100%" />
-
-<img src="profile-orbit.svg" alt="Декоративная анимация орбит" width="100%" />
+<img src="profile-banner.svg" alt="Zukioralian — профиль GitHub" width="100%" />
 
 </div>
 
@@ -10,12 +8,11 @@
 
 ## Проекты
 
-
 <a href="https://github.com/Zukioralian/de-robotize-ru"><img src="project-de-robotize.svg" alt="de-robotize-ru: скилл для редактуры русских текстов и линтер mtlint на Go" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/de-robotize-en"><img src="project-derobotize-en.svg" alt="de-robotize-en: скилл для редактуры английских текстов и линтер mtlint на Go" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/md3-skill"><img src="project-md3-skill.svg" alt="md3-skill: скилл Material Design 3 для кодинг-агентов, бета" width="100%" /></a>
+<a href="https://github.com/Zukioralian/md3-skill"><img src="project-md3-skill.svg" alt="md3-skill: скилл Material Design 3 для кодинг-агентов, v0.1.0" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/omni-fetch"><img src="project-omni-fetch.svg" alt="omni-fetch: системная информация в терминале, 89 модулей, темы и экспорт в JSON, SVG и HTML" width="100%" /></a>
 
