@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">omni-pipes</title>
+  <desc id="desc">Трубы ползут по терминалу. Рерайт pipes на Rust: один бинарник, Windows-бэкенд, размер 21 КиБ.</desc>
+  <rect width="1200" height="250" rx="30" fill="#211b2b"/>
+  <g transform="translate(68 70)">
+    <rect width="96" height="96" rx="30" fill="#4f378b"/>
+    <g fill="none" stroke="#d0bcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 76V44h28V20M48 76V56h28V32"/>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="198" y="80" font-size="35" font-weight="700" fill="#eaddff">omni-pipes</text>
+    <text x="198" y="121" font-size="23" fill="#d0bcff">Трубы ползут по терминалу</text>
+    <text x="198" y="158" font-size="20" fill="#cac4d0">Рерайт pipes на Rust: один бинарник, Windows-бэкенд, размер 21 КиБ.</text>
+    <rect x="198" y="185" width="228" height="39" rx="19.5" fill="#4f378b"/>
+    <text x="221" y="211" font-size="18" fill="#eaddff">Открыть репозиторий</text>
+  </g>
+  <g transform="translate(1090 67)"><path d="M0-30 L8-8 L30-8 L12 5 L19 28 L0 14 L-19 28 L-12 5 L-30-8 L-8-8 Z" fill="none" stroke="#d0bcff" stroke-width="3" stroke-linejoin="round"/></g>
+</svg>
