@@ -17,9 +17,9 @@
 
 <a href="https://github.com/Zukioralian/md3-skill"><img src="project-md3-skill.svg" alt="md3-skill: скилл Material Design 3 для кодинг-агентов, бета" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/omni-fetch"><img src="project-omni-fetch.svg" alt="omni-fetch: системная информация в терминале, 86 модулей, темы и экспорт в JSON, SVG и HTML" width="100%" /></a>
+<a href="https://github.com/Zukioralian/omni-fetch"><img src="project-omni-fetch.svg" alt="omni-fetch: системная информация в терминале, 89 модулей, темы и экспорт в JSON, SVG и HTML" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/omni-iuse"><img src="project-omni-iuse.svg" alt="omni-iuse: I USE ARCH BTW в терминале, 432 дистрибутива и 72 DE/WM" width="100%" /></a>
+<a href="https://github.com/Zukioralian/omni-iuse"><img src="project-omni-iuse.svg" alt="omni-iuse: I USE ARCH BTW в терминале, 454 дистрибутива и 109 DE/WM" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/omni-hollywood"><img src="project-omni-hollywood.svg" alt="omni-hollywood: hollywood в одном бинарнике на Rust" width="100%" /></a>
 

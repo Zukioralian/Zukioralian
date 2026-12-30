@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
   <title id="title">omni-bonsai</title>
   <desc id="desc">Бонсай растёт в терминале. Рерайт cbonsai на Rust: все флаги оригинала.</desc>
-  <rect width="1200" height="250" rx="38" fill="#0b0b0b"/>
-  <rect x="28" y="28" width="1144" height="194" rx="32" fill="#101010"/>
-  <g font-family="Noto Sans, system-ui, sans-serif">
-    <text x="72" y="84" font-size="42" font-weight="800" letter-spacing="-1" fill="#ffffff">omni-bonsai</text>
-    <text x="74" y="124" font-size="24" fill="#d4d4d4">Бонсай растёт в терминале</text>
-    <text x="74" y="156" font-size="20" fill="#8a8a8a">Рерайт cbonsai на Rust: все флаги оригинала.</text>
-    <rect x="72" y="174" width="238" height="38" rx="20" fill="#141414"/>
-    <text x="191" y="199" font-size="17" font-weight="600" text-anchor="middle" fill="#d4d4d4">Открыть репозиторий</text>
+  <rect width="1200" height="250" rx="32" fill="#0b0b0b"/>
+  <g font-family="Noto Sans, sans-serif">
+    <text x="64" y="82" font-size="42" font-weight="800" letter-spacing="-1" fill="#ffffff">omni-bonsai</text>
+    <text x="64" y="124" font-size="24" fill="#bdbdbd">Бонсай растёт в терминале</text>
+    <text x="64" y="162" font-size="21" fill="#8a8a8a">Рерайт cbonsai на Rust: все флаги оригинала.</text>
+    <rect x="64" y="186" width="244" height="40" rx="20" fill="#141414"/>
+    <text x="186" y="212" text-anchor="middle" font-size="18" fill="#a8a8a8">Открыть репозиторий</text>
+    <rect x="1056" y="48" width="80" height="40" rx="20" fill="#101010"/>
+    <text x="1096" y="74" text-anchor="middle" font-size="18" fill="#8a8a8a">Rust</text>
   </g>
 </svg>
