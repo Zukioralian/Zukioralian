@@ -18,7 +18,7 @@
 
 <a href="https://github.com/Zukioralian/omni-iuse"><img src="project-omni-iuse.svg" alt="omni-iuse: I USE ARCH BTW в терминале, 454 дистрибутива и 109 DE/WM" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/omni-hollywood"><img src="project-omni-hollywood.svg" alt="omni-hollywood: hollywood в одном бинарнике на Rust" width="100%" /></a>
+<a href="https://github.com/Zukioralian/hecker-rs"><img src="project-hecker-rs.svg" alt="hecker-rs: hollywood в одном бинарнике на Rust" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/rustpipes"><img src="project-rustpipes.svg" alt="rustpipes: трубы ползут по терминалу, рерайт на Rust" width="100%" /></a>
 
