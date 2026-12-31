@@ -24,6 +24,6 @@
 
 <a href="https://github.com/Zukioralian/zenbonsai"><img src="project-zenbonsai.svg" alt="zenbonsai: бонсай растёт в терминале, рерайт на Rust" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/omni-cava"><img src="project-omni-cava.svg" alt="omni-cava: аудиовизуализатор в терминале, рерайт на Rust" width="100%" /></a>
+<a href="https://github.com/Zukioralian/cava-rs"><img src="project-cava-rs.svg" alt="cava-rs: аудиовизуализатор в терминале, рерайт на Rust" width="100%" /></a>
 
 <img src="profile-disclaimer.svg" alt="Дисклеймер: я не программист и сам код не пишу. Проекты собираю с помощью ИИ." width="100%" />
