@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
   <defs><linearGradient id="title-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#d4d4d4"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient></defs>
-  <title id="title">omni-bonsai</title>
+  <title id="title">zenbonsai</title>
   <desc id="desc">Бонсай растёт в терминале. Рерайт cbonsai на Rust: виды деревьев, сезоны, градиенты и пресеты. Версия: v0.2.0.</desc>
   <rect width="1200" height="250" rx="38" fill="#0b0b0b"/>
   <rect x="28" y="28" width="1144" height="194" rx="32" fill="#101010"/>
   <g font-family="Noto Sans, system-ui, sans-serif">
-    <text x="72" y="84" font-size="42" font-weight="800" letter-spacing="-1" fill="url(#title-gradient)">omni-bonsai</text>
+    <text x="72" y="84" font-size="42" font-weight="800" letter-spacing="-1" fill="url(#title-gradient)">zenbonsai</text>
     <rect x="1036" y="52" width="92" height="38" rx="19" fill="#141414"/>
     <text x="1082" y="77" font-size="17" font-weight="600" text-anchor="middle" fill="#8a8a8a">v0.2.0</text>
     <text x="74" y="124" font-size="24" fill="#d4d4d4">Бонсай растёт в терминале</text>

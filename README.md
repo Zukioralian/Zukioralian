@@ -22,7 +22,7 @@
 
 <a href="https://github.com/Zukioralian/rustpipes"><img src="project-rustpipes.svg" alt="rustpipes: трубы ползут по терминалу, рерайт на Rust" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/omni-bonsai"><img src="project-omni-bonsai.svg" alt="omni-bonsai: бонсай растёт в терминале, рерайт на Rust" width="100%" /></a>
+<a href="https://github.com/Zukioralian/zenbonsai"><img src="project-zenbonsai.svg" alt="zenbonsai: бонсай растёт в терминале, рерайт на Rust" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/omni-cava"><img src="project-omni-cava.svg" alt="omni-cava: аудиовизуализатор в терминале, рерайт на Rust" width="100%" /></a>
 
