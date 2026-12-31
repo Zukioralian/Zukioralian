@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-banner.svg" alt="Zukioralian — профиль GitHub" width="100%" />
+<img src="profile-banner.svg" alt="Zukioralian: профиль GitHub" width="100%" />
 
 </div>
 
@@ -20,7 +20,7 @@
 
 <a href="https://github.com/Zukioralian/omni-hollywood"><img src="project-omni-hollywood.svg" alt="omni-hollywood: hollywood в одном бинарнике на Rust" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/omni-pipes"><img src="project-omni-pipes.svg" alt="omni-pipes: трубы ползут по терминалу, рерайт на Rust" width="100%" /></a>
+<a href="https://github.com/Zukioralian/rustpipes"><img src="project-rustpipes.svg" alt="rustpipes: трубы ползут по терминалу, рерайт на Rust" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/omni-bonsai"><img src="project-omni-bonsai.svg" alt="omni-bonsai: бонсай растёт в терминале, рерайт на Rust" width="100%" /></a>
 
