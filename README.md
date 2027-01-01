@@ -8,9 +8,9 @@
 
 ## Проекты
 
-<a href="https://github.com/Zukioralian/de-robotize-ru"><img src="project-de-robotize.svg" alt="de-robotize-ru: скилл для редактуры русских текстов и линтер mtlint на Go" width="100%" /></a>
+<a href="https://github.com/Zukioralian/de-robotize-ru"><img src="project-de-robotize.svg" alt="de-robotize-ru: скилл для редактуры русских текстов и линтер mtlint на Python" width="100%" /></a>
 
-<a href="https://github.com/Zukioralian/de-robotize-en"><img src="project-derobotize-en.svg" alt="de-robotize-en: скилл для редактуры английских текстов и линтер mtlint на Go" width="100%" /></a>
+<a href="https://github.com/Zukioralian/de-robotize-en"><img src="project-derobotize-en.svg" alt="de-robotize-en: скилл для редактуры английских текстов и линтер mtlint на Python" width="100%" /></a>
 
 <a href="https://github.com/Zukioralian/md3-skill"><img src="project-md3-skill.svg" alt="md3-skill: скилл Material Design 3 для кодинг-агентов, v0.1.0" width="100%" /></a>
 
